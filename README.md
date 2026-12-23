@@ -10,7 +10,6 @@ Traditional test data is static and limited.
 LLMs help discover:
 - Edge cases
 - Boundary values
-- Invalid combinations
 
 ## How It Works
 1. QA-specific prompts are created dynamically
